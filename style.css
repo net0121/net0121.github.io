@@ -81,11 +81,6 @@ html, body {
     text-align: center;
 }
 
-.board-item:hover {
-    transform: translateY(-6px);
-}
-
-/* Spaced-out, arced layout like Kirby Super Star's sub-game icon row */
 .item-1 {
     top: 18%;
     left: 8%;
@@ -101,7 +96,7 @@ html, body {
     left: 70%;
 }
 
-.hover-glow-link {
+.glow-link {
     display: block;
     border-radius: 8px;
     overflow: hidden;
@@ -110,7 +105,7 @@ html, body {
     background-color: rgba(0, 0, 0, 0.15);
 }
 
-.hover-glow-image {
+.glow-image {
     width: 100%;
     aspect-ratio: 1 / 1;
     object-fit: contain;
@@ -120,8 +115,7 @@ html, body {
     outline: none;
 }
 
-/* Rainbow cursor-style glow, like the rotating star cursor
-   on the Kirby Super Star select screen */
+/* Rainbow glow when a hover happens for the mouse thing*/
 @keyframes cycle-glow {
     0%   { box-shadow: 0 0 0 4px #7a3b00, 0 0 22px 6px rgba(255, 255, 255, 0.8); }
     20%  { box-shadow: 0 0 0 4px #7a3b00, 0 0 22px 6px rgba(100, 180, 255, 0.8); }
@@ -131,7 +125,7 @@ html, body {
     100% { box-shadow: 0 0 0 4px #7a3b00, 0 0 22px 6px rgba(255, 255, 255, 0.8); }
 }
 
-.board-item:hover .hover-glow-link {
+.board-item:hover .glow-link {
     animation: cycle-glow 1.2s steps(6) infinite;
 }
 

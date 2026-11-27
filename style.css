@@ -35,8 +35,7 @@ html, body {
     }
 }
 
-/* Extra twinkling stars scattered over the whole screen for that
-   sub-game select screen sparkle */
+/* Extra twinkling stars (the bg) */
 .star-sparkles {
     position: fixed;
     inset: 0;
